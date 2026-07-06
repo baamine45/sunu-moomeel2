@@ -1,0 +1,133 @@
+/* HERO */
+
+.about-hero{
+     min-height: 85vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('../images/hero/home.jpg');
+    background-size: cover;
+    background-position: center;
+   
+    color: white;
+}
+
+.about-hero h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.about-hero .container{
+    position: relative;
+    z-index: 2;
+    padding: 24px;
+}
+
+.about-hero h1{
+    text-shadow: 0 8px 26px rgba(0,0,0,0.55);
+}
+
+.about-hero p{
+    color: #e9e9e9;
+    text-shadow: 0 6px 20px rgba(0,0,0,0.45);
+}
+
+/* HISTOIRE */
+
+.about-story{
+    padding:100px 0;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.about-image img{
+    border-radius:10px;
+}
+
+.about-content h2{
+    margin-bottom:20px;
+    font-size:42px;
+}
+
+.about-content p{
+    margin-bottom:15px;
+}
+
+/* MISSION */
+
+.mission{
+    padding:100px 0;
+    background:white;
+}
+
+.mission-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.mission-card{
+    text-align:center;
+    padding:40px;
+    background:var(--light-bg);
+    border-radius:10px;
+}
+
+.mission-card i{
+    font-size:40px;
+    color:var(--secondary-color);
+    margin-bottom:20px;
+}
+
+/* TEAM */
+
+.team{
+    padding:100px 0;
+}
+
+.team-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.team-card{
+    background:white;
+    text-align:center;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.team-card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.team-card h3{
+    margin-top:20px;
+}
+
+.team-card p{
+    margin-bottom:20px;
+    color:#666;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .about-grid,
+    .mission-grid,
+    .team-grid{
+        grid-template-columns:1fr;
+    }
+
+}

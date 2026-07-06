@@ -1,0 +1,261 @@
+
+/* -----------------------------------------
+   BOUTIQUE.CSS : commentaires de stylisation
+   Ce fichier gère le style de la page boutique,
+   avec une section hero, les catégories, les filtres
+   et la grille de produits.
+----------------------------------------- */
+
+/* HERO
+   Style de la bannière principale en haut de la page.
+   On y définit le fond sombre, le texte centré et la taille du titre. */
+.shop-hero{
+     min-height: 85vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('../images/hero/home.jpg');
+    background-size: cover;
+    background-position: center;
+   
+    color: white;
+
+}
+
+/* Titre principal de la section hero */
+.shop-hero h1{
+    font-size: 60px;
+    margin-bottom: 10px;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.shop-hero .container{
+    position: relative;
+    z-index: 2;
+    padding: 24px;
+}
+
+.shop-hero h1{
+    text-shadow: 0 8px 26px rgba(0,0,0,0.55);
+}
+
+.shop-hero p{
+    color: #e9e9e9;
+    text-shadow: 0 6px 20px rgba(0,0,0,0.45);
+}
+
+/* Texte descriptif sous le titre hero */
+.shop-hero p{
+    color: #d1d1d1;
+}
+
+
+/* CATEGORIES
+   Barre de filtres des catégories de produits.
+   Les liens sont des boutons légers avec effet hover. */
+.shop-categories{
+    background: white;
+    padding: 30px 0;
+    border-bottom: 1px solid #E5E5E5;
+}
+
+/* Conteneur des catégories : alignement horizontal et espacement */
+.categories-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Boutons de catégorie non sélectionnés */
+.categories-container a{
+    text-decoration: none;
+    color: #111111;
+    padding: 12px 24px;
+    border: 1px solid #E5E5E5;
+    border-radius: 5px;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+/* Effet au survol des boutons de catégorie */
+.categories-container a:hover{
+    background: #C58A2B;
+    color: white;
+}
+
+/* Style de la catégorie active sélectionnée */
+.category-active{
+    background: #C58A2B;
+    color: white !important;
+}
+
+/* SHOP SECTION
+   Mise en page principale de la boutique.
+   Deux colonnes : filtres à gauche et produits à droite. */
+.shop-section{
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 40px;
+    padding: 60px 0;
+}
+
+/* FILTERS                   lhggiu
+   Conteneur des filtres de recherche et des options supplémentaires. */
+.filters{
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    height: fit-content;
+}
+
+/* Titre de la section filtres */
+.filters h3{
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+/* Liste des filtres sans puces */
+.filters ul{
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+/* Ligne de filtre cliquable */
+.filters ul li{
+    margin-bottom: 15px;
+    color: #666666;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Couleur au survol des éléments de filtre */
+.filters ul li:hover{
+    color: #C58A2B;
+}
+
+/* Conteneur des tailles disponibles */
+.sizes{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+/* Boutons de taille */
+.sizes span{
+    width: 40px;
+    height: 40px;
+    border: 1px solid #E5E5E5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* Conteneur des couleurs disponibles */
+.colors{
+    display: flex;
+    gap: 15px;
+}
+
+/* Pastilles de couleur */
+.colors span{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* Couleurs prédéfinies pour les pastilles */
+.black{
+    background: black;
+}
+
+.brown{
+    background: brown;
+}
+
+.gold{
+    background: #C58A2B;
+}
+
+/* PRODUCTS GRID
+   Grille de produits responsive avec cartes produits. */
+.products-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+    gap: 30px;
+}
+
+/* Carte produit : fond, bord arrondi, ombre et transition */
+.product-card{
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Léger effet de survol sur chaque carte produit */
+.product-card:hover{
+    transform: translateY(-8px);
+}
+
+/* Image produit dimensionnée et recadrée proprement */
+.product-card img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Informations de produit sous l'image */
+.product-info{
+    padding: 20px;
+}
+
+/* Nom ou titre du produit */
+.product-info h4{
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+/* Prix ou label d'accent */
+.product-info p{
+    color: #C58A2B;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Bouton d'ajout ou d'action produit */
+.product-info button{
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background: #111111;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+/* Effet hover pour le bouton produit */
+.product-info button:hover{
+    background: #C58A2B;
+}
+
+/* RESPONSIVE
+   Ajustements pour les écrans moyens et petits. */
+@media(max-width:992px){
+    .shop-section{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width:768px){
+    .shop-hero h1{
+        font-size: 40px;
+    }
+}

@@ -1,0 +1,91 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   VARIABLES
+========================= */
+
+:root{
+
+    --primary-color:#111111;
+    --secondary-color:#C58A2B;
+    --light-bg:#F8F5F0;
+    --white:#FFFFFF;
+    --text-color:#1A1A1A;
+    --text-light:#666666;
+    --border-color:#E5E5E5;
+
+}
+
+/* =========================
+   GLOBAL
+========================= */
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: var(--light-bg);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+
+h1,
+h2,
+h3,
+h4{
+    font-family: 'Cormorant Garamond', serif;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn{
+    display: inline-block;
+    padding: 14px 28px;
+    background: var(--secondary-color);
+    color: white;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+.btn:hover{
+    background: #a96f18;
+}
